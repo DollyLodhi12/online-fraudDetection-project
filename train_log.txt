@@ -1,0 +1,15 @@
+Saved model to model.pkl
+Classification report:
+               precision    recall  f1-score   support
+
+           0     0.9819    0.9990    0.9903      1950
+           1     0.8750    0.2800    0.4242        50
+
+    accuracy                         0.9810      2000
+   macro avg     0.9284    0.6395    0.7073      2000
+weighted avg     0.9792    0.9810    0.9762      2000
+
+ROC AUC: 0.9098974358974359
+
+
+STDERR:
